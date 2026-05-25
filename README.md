@@ -166,7 +166,8 @@ Switch# show vlan brief
 1. Instalar [Cisco Packet Tracer](https://www.netacad.com) (requiere cuenta gratuita de Netacad)
 2. Clonar este repositorio:
 ```bash
-git clone https://github.com/tuusuario/simulacion-red-empresarial.git
+git clone https://github.com/Knin90/simulacion-red-empresarial.git
+cd simulacion-red-empresarial
 ```
 3. Abrir el archivo `red_empresarial.pkt` con Packet Tracer
 4. Explorar la topología y verificar las configuraciones
