@@ -19,9 +19,7 @@ por listas de control de acceso y salida a internet por NAT.
 
 ## Topología de Red
 
-                   |
-
----
+<img src="Images/topologia.png" alt="topologia" width="500">
 
 ## Tecnologías utilizadas
 
